@@ -1,0 +1,632 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Basic page settings -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Page title shown in browser tab -->
+    <title>ThreatLens | AI-Powered Phishing URL Detection</title>
+
+    <!-- Website description -->
+    <meta name="description"
+        content="ThreatLens detects phishing URLs using machine learning and explainable AI-based reasoning.">
+
+    <!-- Google Font: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Our website stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- =========================================================
+         HEADER / NAVIGATION
+         ========================================================= -->
+    <header class="site-header">
+
+        <div class="container navbar">
+
+            <!-- ThreatLens logo and name -->
+            <a href="#" class="brand">
+                <img src="../app/assets/logo.png" alt="ThreatLens Logo" class="brand-logo">
+                <span>ThreatLens</span>
+            </a>
+
+            <!-- Navigation links -->
+            <nav class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+            </nav>
+
+        </div>
+
+    </header>
+
+
+    <main>
+
+        <!-- =====================================================
+             HERO SECTION
+             ===================================================== -->
+        <section class="hero" id="home">
+
+            <div class="container hero-content">
+
+                <!-- Small label above main heading -->
+                <div class="eyebrow">
+                    <span class="status-dot"></span>
+                    AI-POWERED URL SECURITY
+                </div>
+
+                <!-- Main heading -->
+                <h1>
+                    Detect phishing
+                    <span>before it matters.</span>
+                </h1>
+
+                <!-- Hero description -->
+                <p class="hero-description">
+                    Analyze a URL using machine learning and intelligent
+                    rule-based reasoning to identify potential phishing threats.
+                </p>
+
+
+                <!-- =================================================
+                     URL ANALYZER
+                     ================================================= -->
+                <div class="analyzer-card">
+
+                    <div class="analyzer-heading">
+                        <div>
+                            <h2>Analyze a URL</h2>
+                            <p>Enter a website address to check its security.</p>
+                        </div>
+
+                        <!-- Security icon -->
+                        <div class="shield-icon">
+                            ✓
+                        </div>
+                    </div>
+
+
+                    <!-- URL input form -->
+                    <form id="urlForm" class="url-form">
+
+                        <div class="input-wrapper">
+
+                            <span class="input-icon">⌕</span>
+
+                            <input
+                                type="url"
+                                id="urlInput"
+                                name="url"
+                                placeholder="https://example.com"
+                                autocomplete="off"
+                                required
+                            >
+
+                        </div>
+
+                        <button type="submit" id="analyzeButton">
+                            Analyze URL
+                            <span>→</span>
+                        </button>
+
+                    </form>
+
+
+                    <!-- Small feature indicators -->
+                    <div class="feature-tags">
+
+                        <span>
+                            <span class="tag-check">✓</span>
+                            Machine Learning
+                        </span>
+
+                        <span>
+                            <span class="tag-check">✓</span>
+                            AI Reasoning
+                        </span>
+
+                        <span>
+                            <span class="tag-check">✓</span>
+                            Explainable Results
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================================
+             ANALYSIS RESULT SECTION
+             ===================================================== -->
+        <section class="results-section" id="results">
+
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="section-label">ANALYSIS RESULT</span>
+                    <h2>Security assessment</h2>
+                    <p>
+                        ThreatLens combines machine learning with
+                        rule-based expert reasoning.
+                    </p>
+                </div>
+
+
+                <!-- =================================================
+                     TWO MAIN RESULT CARDS
+                     ================================================= -->
+                <div class="result-grid">
+
+                    <!-- Machine Learning Result -->
+                    <article class="result-card">
+
+                        <div class="result-card-header">
+
+                            <div class="result-title">
+                                <div class="result-icon ml-icon">
+                                    ML
+                                </div>
+
+                                <div>
+                                    <h3>Machine Learning</h3>
+                                    <p>Random Forest Classifier</p>
+                                </div>
+                            </div>
+
+                            <span class="result-status" id="mlStatus">
+                                WAITING
+                            </span>
+
+                        </div>
+
+
+                        <!-- Prediction -->
+                        <div class="prediction-box">
+
+                            <span class="prediction-label">
+                                PREDICTION
+                            </span>
+
+                            <strong id="mlPrediction">
+                                —
+                            </strong>
+
+                        </div>
+
+
+                        <!-- Confidence / risk -->
+                        <div class="metric-row">
+
+                            <div>
+                                <span>Confidence</span>
+                                <strong id="mlConfidence">—</strong>
+                            </div>
+
+                            <div>
+                                <span>Risk Score</span>
+                                <strong id="mlRisk">—</strong>
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- AI Expert System Result -->
+                    <article class="result-card">
+
+                        <div class="result-card-header">
+
+                            <div class="result-title">
+
+                                <div class="result-icon ai-icon">
+                                    AI
+                                </div>
+
+                                <div>
+                                    <h3>AI Expert Analysis</h3>
+                                    <p>IF–THEN Rule-Based Reasoning</p>
+                                </div>
+
+                            </div>
+
+                            <span class="result-status" id="aiStatus">
+                                WAITING
+                            </span>
+
+                        </div>
+
+
+                        <!-- AI risk -->
+                        <div class="prediction-box">
+
+                            <span class="prediction-label">
+                                RISK LEVEL
+                            </span>
+
+                            <strong id="aiRiskLevel">
+                                —
+                            </strong>
+
+                        </div>
+
+
+                        <!-- AI reasoning summary -->
+                        <div class="ai-summary">
+                            <span>Triggered Rules</span>
+                            <strong id="triggeredRules">
+                                0
+                            </strong>
+                        </div>
+
+                    </article>
+
+                </div>
+
+
+                <!-- =================================================
+                     WHY THIS RESULT?
+                     ================================================= -->
+                <div class="explanation-section">
+
+                    <div class="section-heading left">
+
+                        <span class="section-label">
+                            EXPLAINABLE ANALYSIS
+                        </span>
+
+                        <h2>Why this result?</h2>
+
+                        <p>
+                            ThreatLens examines the structure and characteristics
+                            of the submitted URL to identify suspicious patterns.
+                        </p>
+
+                    </div>
+
+
+                    <!-- Feature cards -->
+                    <div class="feature-grid">
+
+                        <div class="indicator-card">
+
+                            <span class="indicator-name">
+                                HTTPS
+                            </span>
+
+                            <strong id="httpsResult">
+                                —
+                            </strong>
+
+                            <p>
+                                Secure connection indicator
+                            </p>
+
+                        </div>
+
+
+                        <div class="indicator-card">
+
+                            <span class="indicator-name">
+                                URL Length
+                            </span>
+
+                            <strong id="urlLengthResult">
+                                —
+                            </strong>
+
+                            <p>
+                                Number of characters
+                            </p>
+
+                        </div>
+
+
+                        <div class="indicator-card">
+
+                            <span class="indicator-name">
+                                Subdomains
+                            </span>
+
+                            <strong id="subdomainResult">
+                                —
+                            </strong>
+
+                            <p>
+                                Detected subdomain levels
+                            </p>
+
+                        </div>
+
+
+                        <div class="indicator-card">
+
+                            <span class="indicator-name">
+                                Suspicious Words
+                            </span>
+
+                            <strong id="suspiciousWordResult">
+                                —
+                            </strong>
+
+                            <p>
+                                Security-related terms
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- =================================================
+                     URL STRUCTURE ANALYSIS
+                     ================================================= -->
+                <div class="analysis-panel">
+
+                    <div class="panel-header">
+
+                        <div>
+                            <span class="section-label">
+                                URL STRUCTURE
+                            </span>
+
+                            <h3>Detected URL characteristics</h3>
+                        </div>
+
+                    </div>
+
+
+                    <div class="url-display">
+                        <span id="analyzedUrl">
+                            No URL analyzed yet.
+                        </span>
+                    </div>
+
+
+                    <!-- Feature list -->
+                    <div class="feature-list">
+
+                        <div class="feature-row">
+                            <span>URL Length</span>
+                            <strong id="featureUrlLength">—</strong>
+                        </div>
+
+                        <div class="feature-row">
+                            <span>Dots</span>
+                            <strong id="featureDots">—</strong>
+                        </div>
+
+                        <div class="feature-row">
+                            <span>Digits</span>
+                            <strong id="featureDigits">—</strong>
+                        </div>
+
+                        <div class="feature-row">
+                            <span>Hyphens</span>
+                            <strong id="featureHyphens">—</strong>
+                        </div>
+
+                        <div class="feature-row">
+                            <span>Special Characters</span>
+                            <strong id="featureSpecialChars">—</strong>
+                        </div>
+
+                        <div class="feature-row">
+                            <span>HTTPS</span>
+                            <strong id="featureHttps">—</strong>
+                        </div>
+
+                        <div class="feature-row">
+                            <span>@ Symbol</span>
+                            <strong id="featureAt">—</strong>
+                        </div>
+
+                        <div class="feature-row">
+                            <span>Query Characters</span>
+                            <strong id="featureQuery">—</strong>
+                        </div>
+
+                        <div class="feature-row">
+                            <span>IP Address</span>
+                            <strong id="featureIp">—</strong>
+                        </div>
+
+                        <div class="feature-row">
+                            <span>Subdomains</span>
+                            <strong id="featureSubdomains">—</strong>
+                        </div>
+
+                        <div class="feature-row">
+                            <span>Suspicious Word</span>
+                            <strong id="featureSuspicious">—</strong>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- =================================================
+                     AI RULE REASONING
+                     ================================================= -->
+                <div class="rules-panel">
+
+                    <div class="panel-header">
+
+                        <div>
+
+                            <span class="section-label">
+                                AI EXPERT SYSTEM
+                            </span>
+
+                            <h3>Rule-based reasoning</h3>
+
+                            <p>
+                                The expert system evaluates URL indicators
+                                using predefined IF–THEN rules.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Rules will be inserted here by JavaScript -->
+                    <div id="rulesContainer" class="rules-container">
+
+                        <div class="empty-rules">
+                            No rules triggered yet.
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- =================================================
+                     SAFETY RECOMMENDATION
+                     ================================================= -->
+                <div class="recommendation-card">
+
+                    <div class="recommendation-icon">
+                        !
+                    </div>
+
+                    <div>
+
+                        <span class="section-label">
+                            SAFETY RECOMMENDATION
+                        </span>
+
+                        <h3 id="recommendationTitle">
+                            Analyze a URL to receive a recommendation.
+                        </h3>
+
+                        <p id="recommendationText">
+                            ThreatLens will provide a recommendation based
+                            on the combined analysis.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================================
+             ABOUT SECTION
+             ===================================================== -->
+        <section class="about-section" id="about">
+
+            <div class="container about-grid">
+
+                <div>
+
+                    <span class="section-label">
+                        ABOUT THREATLENS
+                    </span>
+
+                    <h2>
+                        Machine learning with
+                        explainable AI reasoning.
+                    </h2>
+
+                </div>
+
+
+                <div class="about-content">
+
+                    <p>
+                        ThreatLens is an explainable phishing URL detection
+                        system designed to identify suspicious URLs using
+                        machine learning and rule-based artificial intelligence.
+                    </p>
+
+                    <p>
+                        The system extracts structural characteristics from a
+                        URL, analyzes them using a trained Random Forest model,
+                        and applies IF–THEN expert rules to provide an
+                        understandable security assessment.
+                    </p>
+
+
+                    <div class="about-points">
+
+                        <div>
+                            <strong>11</strong>
+                            <span>URL Features</span>
+                        </div>
+
+                        <div>
+                            <strong>RF</strong>
+                            <span>ML Model</span>
+                        </div>
+
+                        <div>
+                            <strong>AI</strong>
+                            <span>Expert Reasoning</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- =========================================================
+         FOOTER
+         ========================================================= -->
+    <footer class="site-footer">
+
+        <div class="container footer-content">
+
+            <div class="footer-brand">
+                <img src="../app/assets/logo.png" alt="ThreatLens Logo">
+                <span>ThreatLens</span>
+            </div>
+
+            <p>
+                Explainable phishing URL detection using machine learning
+                and rule-based AI.
+            </p>
+
+            <span class="copyright">
+                Project by S.Y. Kadlag
+            </span>
+
+        </div>
+
+    </footer>
+
+
+    <!-- Website JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
